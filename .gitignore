@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Working directories created by transcribe.py / cut_takes.py
+*_нарезка/
+*_cut/
+
+# Media
+*.mov
+*.mp4
+*.mkv
+*.wav
+*.mp3
+
+# Transcription cache / intermediate artifacts
+words.json
+segments.txt
+fillers.json
+frames_*.json
+transcribe.log
+whisper_raw/
+cut_plan.json

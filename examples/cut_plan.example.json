@@ -1,0 +1,65 @@
+{
+ "version": 1,
+ "script_file": "/абс/путь/к/сценарию.md",
+ "sequence_name": "Выпуск 42 — черновик",
+ "items": [
+  {
+   "id": 1,
+   "slug": "01_вступление",
+   "title": "Вступление",
+   "script_heading": "## Вступление",
+   "takes": [
+    {"n": 1, "segments": [3, 9], "quality": "aborted",
+     "start_s": null, "end_s": null, "note": "оборвался, поперхнулся"},
+    {"n": 2, "segments": [11, 20], "quality": "ok",
+     "start_s": null, "end_s": null, "note": "",
+     "cuts": [
+      {"start_s": 42.10, "end_s": 47.85, "kind": "повтор",
+       "reason": "«На этой неделе разработчики…» ×2 в начале дубля, оставлена вторая версия"},
+      {"start_s": 61.30, "end_s": 66.00, "kind": "реплика",
+       "reason": "реплика монтажёру «здесь поставь плашку с датой»"}
+     ]}
+   ],
+   "final_take": 2,
+   "final_reason": "последний дубль полный, первый оборвался"
+  },
+  {
+   "id": 2,
+   "slug": "02_open-ide-agents",
+   "title": "Новая версия открытой IDE добавила ИИ-агентов",
+   "script_heading": "## ОТКРЫТАЯ IDE ДОБАВИЛА АГЕНТОВ",
+   "takes": [
+    {"n": 1, "segments": [25, 31], "quality": "false_start",
+     "start_s": null, "end_s": null, "note": "1-2 предложения, дальше сбился"},
+    {"n": 2, "segments": [33, 40], "quality": "worse",
+     "start_s": null, "end_s": null, "note": "рассказал, но перепутал версию продукта"},
+    {"n": 3, "segments": [42, 50], "quality": "ok",
+     "start_s": null, "end_s": null, "note": ""}
+   ],
+   "final_take": 3,
+   "final_reason": "единственный дубль без фактической ошибки"
+  },
+  {
+   "id": 3,
+   "slug": "03_cloud-pricing",
+   "title": "Разработчики жалуются на цены облачного сервиса",
+   "script_heading": "## ОБЛАЧНЫЙ СЕРВИС ПОДНЯЛ ЦЕНЫ",
+   "takes": [
+    {"n": 1, "segments": [55, 66], "quality": "ok",
+     "start_s": null, "end_s": 210.4,
+     "note": "конец уточнён вручную — whisper склеил с началом следующей новости"}
+   ],
+   "final_take": 1,
+   "final_reason": "единственный дубль"
+  }
+ ],
+ "extras": [
+  {"kind": "editor_talk", "segments": [10, 10],
+   "note": "«так, погоди, начну заново»"},
+  {"kind": "unmatched", "segments": [95, 97],
+   "note": "обсуждение света с оператором, к сценарию не относится"}
+ ],
+ "session_warnings": [
+  "новость 03 записана одним дублем — при монтаже проверить конец на слух"
+ ]
+}
